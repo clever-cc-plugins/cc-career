@@ -78,6 +78,8 @@ For each milestone with data, assign exactly one of: **Hit**, **Missed**,
 **Never average verdicts across milestones into one score.** A plan with two
 milestones hit and one missed gets three separate verdicts, not a 67%.
 
+**Check what's behind an overall impression.** If progress on a milestone comes only as a summary ("mostly on track", "went well"), ask once for the one or two concrete facts behind it before giving **Hit**. Without them, the verdict is **In progress** and the output says it rests on the owner's impression.
+
 For each Hit or In-progress milestone, note "no change needed" or a minor
 refinement. For each Missed milestone, recommend re-running `career-plan` with the
 specific adjustment named (e.g. "re-run `/career-plan` with the timeline extended by
