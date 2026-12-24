@@ -7,23 +7,23 @@ Status: v1 skills implemented and registered in the marketplace catalog. See
 
 ## Key Config Files
 
-| File                                                           | Purpose                                                                    |
-| -------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| `.claude/format-markdown.sh`                                   | PostToolUse hook: formats Markdown files with prettier after edits         |
-| `.claude/guard-secret-files.sh`                                | PreToolUse hook: blocks reads/edits/writes of secret .env files            |
-| `.claude/settings.json`                                        | Permissions, hooks, environment variables                                  |
-| `.githooks/pre-commit`                                         | Secret scanning (gitleaks) + CLAUDE.md table sync                          |
-| `.github/workflows/claude-code-review.yml`                     | Claude review of PRs from trusted authors                                  |
-| `.github/workflows/claude.yml`                                 | Responds to @claude mentions from trusted authors                          |
-| `.github/workflows/release.yml`                                | Release via the shared org plugin-release workflow on push to main         |
-| `.gitignore`                                                   | Git ignore patterns                                                        |
-| `CLAUDE.md`                                                    | Project instructions, loaded every message                                 |
-| `plugins/cc-career/.claude-plugin/plugin.json`                 | Plugin manifest                                                            |
-| `plugins/cc-career/skills/career-onboarding/SKILL.md`          | Skill: Collect career background and goals context via interview           |
-| `plugins/cc-career/skills/career-performance-review/SKILL.md`  | Skill: Verdict career-plan milestones as hit, missed, or in progress       |
-| `plugins/cc-career/skills/career-plan/SKILL.md`                | Skill: Build a career plan (Career Anchor, prioritized skills, milestones) |
-| `plugins/cc-career/skills/personal-branding-strategy/SKILL.md` | Skill: Define personal brand Why/How/What, SWOT, and content themes        |
-| `scripts/sync-config-table.sh`                                 | Keeps Key Config Files table in sync on each commit                        |
+| File                                                           | Purpose                                                                                     |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `.claude/format-markdown.sh`                                   | PostToolUse hook: formats Markdown files with prettier after edits                          |
+| `.claude/guard-secret-files.sh`                                | PreToolUse hook: blocks reads/edits/writes of secret .env files                             |
+| `.claude/settings.json`                                        | Permissions, hooks, environment variables                                                   |
+| `.githooks/pre-commit`                                         | CLAUDE.md table sync, then secret scanning (gitleaks)                                       |
+| `.github/workflows/claude-code-review.yml`                     | Reviews PRs from trusted authors: Claude reads files only, a separate job posts the comment |
+| `.github/workflows/claude.yml`                                 | Responds to @claude mentions from trusted authors                                           |
+| `.github/workflows/release.yml`                                | Release via the shared org plugin-release workflow on push to main                          |
+| `.gitignore`                                                   | Git ignore patterns                                                                         |
+| `CLAUDE.md`                                                    | Project instructions, loaded every message                                                  |
+| `plugins/cc-career/.claude-plugin/plugin.json`                 | Plugin manifest                                                                             |
+| `plugins/cc-career/skills/career-onboarding/SKILL.md`          | Skill: Collect career background and goals context via interview                            |
+| `plugins/cc-career/skills/career-performance-review/SKILL.md`  | Skill: Verdict career-plan milestones as hit, missed, or in progress                        |
+| `plugins/cc-career/skills/career-plan/SKILL.md`                | Skill: Build a career plan (Career Anchor, prioritized skills, milestones)                  |
+| `plugins/cc-career/skills/personal-branding-strategy/SKILL.md` | Skill: Define personal brand Why/How/What, SWOT, and content themes                         |
+| `scripts/sync-config-table.sh`                                 | Keeps Key Config Files table in sync on each commit                                         |
 
 ## Context files
 
